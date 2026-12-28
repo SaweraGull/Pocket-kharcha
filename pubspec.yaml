@@ -1,0 +1,46 @@
+name: pocket_kharcha
+description: Pocket Kharcha - A student expense tracker in Pakistani Rupees (Rs).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Local SQLite database storage
+  sqflite: ^2.4.2
+  # Joins platform-safe database file paths
+  path: ^1.9.1
+  # Donut chart on the Stats screen
+  fl_chart: ^1.2.0
+  # Currency and date formatting
+  intl: ^0.20.2
+  # Poppins typography across the app
+  google_fonts: ^8.1.0
+  # SHA-256 hashing for passwords and security answers
+  crypto: ^3.0.8
+  # Stores logged-in user session ID across app restarts
+  shared_preferences: ^2.5.5
+  # Native share sheet for sharing monthly summaries
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Generates Android launcher icons from assets/icon/app_icon.png
+  flutter_launcher_icons: ^0.14.4
+
+# Android-only launcher icon configuration
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/icon/app_icon.png
