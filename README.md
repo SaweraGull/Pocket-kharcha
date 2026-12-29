@@ -23,7 +23,7 @@ A student expense tracker app built with Flutter — manage your pocket money, s
 
 Pocket Kharcha is a personal finance app designed for students. Most students receive a fixed amount of pocket money every month but have no idea where it disappears. This app solves that problem: record every income and expense in seconds, set a monthly budget, and get a clear visual breakdown of your spending by category.
 
-The app supports multiple user accounts on the same device — each account has its own separate data, protected by a password. Everything is stored locally on the phone using SQLite, so the app works completely offline and your data never leaves your device.it's the very clean and responsive with clean ui.
+The app supports multiple user accounts on the same device — each account has its own separate data, protected by a password. Everything is stored locally on the phone using SQLite, so the app works completely offline and your data never leaves your device.it's the very clean and responsive with clean ui.Its the stratup to spourt our coding journey .
 
 ## Features
 
