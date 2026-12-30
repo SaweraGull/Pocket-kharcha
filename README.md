@@ -147,23 +147,4 @@ flutter build apk --release
 4. Tap the **+** button to add a transaction; Home and Stats refresh automatically.
 5. **Stats** visualizes this month's spending by category, and the summary can be shared from there.
 
-## Developer
 
-<div align="center">
-
-**Daniyal Mustafa**
-
-Full Stack Developer (MERN Stack) · Flutter Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-daniyalrajput599-181717?logo=github&logoColor=white)](https://github.com/daniyalrajput599)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniyal%20Mustafa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniyal-mustafa-519129403)
-
-</div>
-
----
-
-<div align="center">
-
-Made with Flutter by Daniyal Mustafa
-
-</div>
