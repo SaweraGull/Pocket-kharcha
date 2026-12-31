@@ -50,6 +50,7 @@ The app supports multiple user accounts on the same device — each account has 
 
 ### 👤 User Accounts
 - Register and log in with email and password
+add user account 
 - Passwords are hashed with SHA-256 — never stored in plain text
 - Forgot password recovery through a security question
 - Edit profile, change password, or delete your account anytime
